@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "nome": "Conjuto UV",
+        "variacao": "4",
+        "preco_custo": 8,
+        "preco_venda": 13,
+        "quantidade_atual": 12,
+        "estoque_minimo": 5
+    },
+    {
+        "id": 2,
+        "nome": "Conjunto UV",
+        "variacao": "6",
+        "preco_custo": 8,
+        "preco_venda": 13,
+        "quantidade_atual": 4,
+        "estoque_minimo": 5
+    }
+]
